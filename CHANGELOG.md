@@ -1,3 +1,10 @@
+## [0.19.1](https://github.com/gufranco/openscex-modchip/compare/v0.19.0...v0.19.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([556ad20](https://github.com/gufranco/openscex-modchip/commit/556ad202a5b61e054012620b276a488802196384))
+
 # [0.19.0](https://github.com/gufranco/openscex-modchip/compare/v0.18.1...v0.19.0) (2026-10-17)
 
 
